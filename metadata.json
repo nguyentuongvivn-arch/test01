@@ -1,0 +1,6 @@
+{
+  "name": "Local Storage Explorer",
+  "description": "A web-based file explorer to manage local files, upload/download, create folders, and share files via links.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
